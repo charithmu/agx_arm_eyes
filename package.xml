@@ -7,7 +7,7 @@
     Camera adapter and eye-in-hand calibration package for Piper Studio.
     Normalizes supported wrist cameras onto one ROS interface.
   </description>
-  <maintainer email="maintainer@agilexrobotics.com">Agilex Robotics</maintainer>
+  <maintainer email="mung@zhaw.ch">Charith Munasinghe</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
