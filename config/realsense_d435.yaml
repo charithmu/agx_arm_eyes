@@ -1,0 +1,4 @@
+model: realsense_d435
+mount_xacro: placeholder
+optical_frames: []
+default_namespace: wrist_camera

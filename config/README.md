@@ -1,4 +1,4 @@
-# agx_arm_eyes config
+# agx_arm_wristcam config
 
 Planned contents:
 

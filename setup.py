@@ -3,7 +3,7 @@ import os
 from glob import glob
 from pathlib import Path
 
-package_name = "agx_arm_eyes"
+package_name = "agx_arm_wristcam"
 
 setup(
     name=package_name,
@@ -26,6 +26,10 @@ setup(
         (
             os.path.join("share", package_name, "launch"),
             [f for f in glob("launch/*") if Path(f).is_file()],
+        ),
+        (
+            os.path.join("share", package_name, "urdf"),
+            glob("urdf/*"),
         ),
     ],
     install_requires=["setuptools"],

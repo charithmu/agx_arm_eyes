@@ -1,1 +1,0 @@
-"""Camera adapter and calibration package for Piper Studio."""

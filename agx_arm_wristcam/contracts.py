@@ -1,4 +1,4 @@
-"""Shared contract constants for the agx_arm_eyes package."""
+"""Shared contract constants for the agx_arm_wristcam package."""
 
 SUPPORTED_CAMERAS = (
     "realsense_d435",
