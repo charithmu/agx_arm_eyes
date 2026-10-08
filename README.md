@@ -1,6 +1,6 @@
-# agx_arm_eyes
+# agx_arm_wristcam
 
-`agx_arm_eyes` is the camera adapter package for Piper Studio. It is responsible for loading supported wrist cameras through one launch surface, normalizing them onto a stable ROS interface, and owning eye-in-hand calibration storage and selection.
+`agx_arm_wristcam` is the camera adapter package for Piper Studio. It is responsible for loading supported wrist cameras through one launch surface, normalizing them onto a stable ROS interface, and owning eye-in-hand calibration storage and selection.
 
 ## Design Goals
 
@@ -43,7 +43,7 @@
 
 ## Package Layout
 
-- `agx_arm_eyes/`: package source and interface constants
+- `agx_arm_wristcam/`: package source and interface constants
 - `launch/`: future camera bringup and calibration launch files
 - `config/`: future mount and calibration metadata
 

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="agx_wrist_camera" params="parent_link camera_config_file extrinsic_file">
+    <!-- Placeholder macro kept empty during the rename step. -->
+  </xacro:macro>
+</robot>

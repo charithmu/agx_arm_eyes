@@ -2,7 +2,7 @@ from setuptools import find_packages, setup
 import os
 from glob import glob
 
-package_name = "agx_arm_eyes"
+package_name = "agx_arm_wristcam"
 
 setup(
     name=package_name,
@@ -16,11 +16,19 @@ setup(
         ("share/" + package_name, ["package.xml"]),
         (
             os.path.join("share", package_name, "config"),
-            glob("config/*"),
+            glob("config/*.yaml"),
+        ),
+        (
+            os.path.join("share", package_name, "config", "extrinsics"),
+            glob("config/extrinsics/*"),
         ),
         (
             os.path.join("share", package_name, "launch"),
             glob("launch/*"),
+        ),
+        (
+            os.path.join("share", package_name, "urdf"),
+            glob("urdf/*"),
         ),
     ],
     install_requires=["setuptools"],

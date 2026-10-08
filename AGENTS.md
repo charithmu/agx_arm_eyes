@@ -1,4 +1,4 @@
-# agx_arm_eyes Agent Guide
+# agx_arm_wristcam Agent Guide
 
 - This package owns wrist camera integration and eye-in-hand calibration for Piper Studio.
 - Keep the package camera-vendor-agnostic at its external boundary. Vendor-specific topics and parameters must be normalized here, not leaked downstream.
